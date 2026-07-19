@@ -1,9 +1,9 @@
 name: SidebarNetwork
-version: 1.0.0
+version: 1.0.1
 main: com.tututte.sidebar.SidebarPlugin
 api-version: '1.21'
 author: Tututte
-description: Sidebar réseau personnalisable, compatible BungeeCord et PlaceholderAPI
+description: Plugin de sidebar personnalisable pour serveurs Minecraft avec support BungeeCord et PlaceholderAPI. Affiche des informations réseau en temps réel.
 softdepend: [PlaceholderAPI]
 
 commands:
