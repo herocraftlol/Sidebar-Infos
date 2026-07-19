@@ -1,0 +1,20 @@
+name: SidebarNetwork
+version: 1.0.0
+main: com.tututte.sidebar.SidebarPlugin
+api-version: '1.21'
+author: Tututte
+description: Sidebar réseau personnalisable, compatible BungeeCord et PlaceholderAPI
+softdepend: [PlaceholderAPI]
+
+commands:
+  sidebar:
+    description: Gère le plugin Sidebar
+    usage: /sidebar reload
+
+permissions:
+  sidebar.reload:
+    description: Permet de recharger la configuration du sidebar
+    default: op
+  sidebar.zone:
+    description: Permet de définir pos1/pos2 et de créer/supprimer des zones de sidebar
+    default: op

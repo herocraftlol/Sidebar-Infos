@@ -1,0 +1,95 @@
+# =========================================
+# Configuration du SidebarNetwork
+# =========================================
+
+# Intervalle (en ticks, 20 ticks = 1 seconde) de rafraîchissement du sidebar
+update-interval-ticks: 20
+
+# Intervalle (en secondes) entre chaque requête BungeeCord pour connaître
+# le nombre de joueurs connectés sur TOUT le réseau
+bungee-update-interval-seconds: 5
+
+server:
+  # Nom affiché de ce serveur (ex: Survie, Skyblock...)
+  name: "Survie"
+  # Adresse affichée aux joueurs (IP/domaine du réseau, pas forcément ce serveur précis)
+  address: "play.tututte.net"
+
+# Titre du sidebar (accepte les couleurs & et les placeholders)
+title: "&6&lTUTUTTE NETWORK"
+
+# Lignes du sidebar, dans l'ordre d'affichage (de haut en bas)
+# Placeholders disponibles nativement :
+#   %server_name%      -> server.name ci-dessus
+#   %network_players%  -> nombre de joueurs sur tout le réseau BungeeCord
+#   %server_address%   -> server.address ci-dessus
+#   %online%           -> joueurs en ligne sur CE serveur
+#   %max_players%      -> slots max de CE serveur
+#   %player%           -> nom du joueur qui regarde le sidebar
+# Si PlaceholderAPI est installé, tous ses placeholders (%player_name%, %vault_eco_balance%, etc.) fonctionnent aussi.
+lines:
+  - "&7&m----------------&r"
+  - "&fServeur: &a%server_name%"
+  - "&fJoueurs réseau: &a%network_players%"
+  - "&fIP: &b%server_address%"
+  - " "
+  - "&fEn ligne: &a%online%&7/&a%max_players%"
+  - "&7&m----------------&r"
+
+# =========================================
+# Tab list (liste des joueurs) par défaut : header + footer.
+# Mêmes placeholders que le sidebar. Chaque élément de la liste = une ligne.
+# =========================================
+tablist:
+  enabled: true
+  header:
+    - " "
+    - "&6&lTUTUTTE NETWORK"
+    - "&7%server_name%"
+    - " "
+  footer:
+    - " "
+    - "&fJoueurs réseau: &a%network_players%"
+    - "&fIP: &b%server_address%"
+    - " "
+
+# =========================================
+# Layouts nommés, utilisables par des zones (voir /sidebar zone create <nom> <layout>)
+# Une zone sans layout valide retombe automatiquement sur le layout par défaut ci-dessus.
+# Chaque layout peut AUSSI définir son propre tablist (header/footer) ; sinon celui
+# par défaut ci-dessus est utilisé.
+# =========================================
+layouts:
+  spawn:
+    title: "&b&lZONE SPAWN"
+    lines:
+      - "&7&m----------------&r"
+      - "&fBienvenue sur le spawn !"
+      - "&fJoueurs réseau: &a%network_players%"
+      - "&7&m----------------&r"
+    tablist:
+      header:
+        - " "
+        - "&b&lSPAWN"
+        - " "
+      footer:
+        - " "
+        - "&fDétends-toi, tu es au spawn"
+        - " "
+
+  arena:
+    title: "&c&lARENA PVP"
+    lines:
+      - "&7&m----------------&r"
+      - "&cMode PVP activé"
+      - "&fEn ligne: &a%online%&7/&a%max_players%"
+      - "&7&m----------------&r"
+    tablist:
+      header:
+        - " "
+        - "&c&lARENA PVP"
+        - " "
+      footer:
+        - " "
+        - "&cAttention, PVP activé ici !"
+        - " "
