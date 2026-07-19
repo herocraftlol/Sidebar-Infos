@@ -1,0 +1,5 @@
+name: SidebarBungee
+version: 1.0.1
+main: com.tututte.sidebar.SidebarBungeePlugin
+description: Plugin BungeeCord pour supporter SidebarNetwork sur les serveurs Paper. Gère les requêtes de nombre de joueurs réseau.
+author: Tututte
